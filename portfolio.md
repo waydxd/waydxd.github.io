@@ -32,7 +32,7 @@ A comprehensive collection of my coursework, projects, and learning journey at H
 - **COMP 4621** — Computer and Communication Networks
 - **COMP 4901a** — Distributed Systems
 
-- **AWS SAA (In progress)** — [Certification details](/aws-saa.html)
+- **AWS SAA (Passed)** — [Certification details](/aws-saa.html)
 - **AWS AIF-C01 (Passed)** — [Certification details](/aws-aif.html)
 
 ### Mathematics & Statistics
@@ -50,6 +50,17 @@ A comprehensive collection of my coursework, projects, and learning journey at H
 
 ---
 
+## Certifications
+
+<div style="display: flex; gap: 16px; flex-wrap: wrap;">
+  <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="2946678a-105b-4ce9-b810-26d16fc71f2e" data-share-badge-host="https://www.credly.com"></div>
+  <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="b05d97ba-e0c7-4f12-83eb-69cfadb1ec49" data-share-badge-host="https://www.credly.com"></div>
+  <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="9cf7a0f7-8a3e-4a22-a7e7-a04ddf4472f2" data-share-badge-host="https://www.credly.com"></div>
+  <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+</div>
+
+---
+
 ## Skills & Technologies
 
 ### Programming Languages
@@ -63,12 +74,12 @@ A comprehensive collection of my coursework, projects, and learning journey at H
 - **Backend:** Spring Boot, Ktor, Gin-gonic, Node.js
 - **Database:** MySQL, SQLite, MapDB
 - **Development:** Git, Docker, Maven, Gradle
+- **Cloud & Infra:** AWS (SAA, AIF), Docker, Kubernetes, Terraform (learning)
 - **Design:** Figma, Adobe Creative Suite
 
 ### Areas of Interest
 
-- Full-stack Web Development
-- User Experience Design
+- DevOps & Cloud Infrastructure
 - Artificial Intelligence & Machine Learning
 - Human-Computer Interaction
 - Software Engineering Best Practices

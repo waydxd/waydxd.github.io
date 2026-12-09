@@ -5,13 +5,15 @@ title: "Jenson Chan | Portfolio"
 
 # About Me
 
-Hi, I'm Jenson — a Computer Science undergraduate at HKUST (2022–2026) who lives in the computer more than in the real world.
+Hi, I'm Jenson — a Computer Science graduate from HKUST (BEng, 2022–2026), now a Full Stack Web Developer at the HKU Faculty of Dentistry, working on the Vox web platform and API.
 
 I'm a shy Linux user (I use Arch btw), constantly hopping between distros and obsessively tweaking my desktop environment until it's *just right*.
 
 > *A computer is like air conditioning – it becomes useless when you open Windows.* — Linus Torvalds
 
-I'm passionate about full-stack development — I love crafting frontends just as much as building robust backend systems. AI fascinates me, though I have a love-hate relationship with the math behind it (currently suffering through those "optional" math courses I chose to take).
+I'm moving toward DevOps and cloud infrastructure — currently learning Terraform, after earning AWS Solutions Architect Associate (following AI Practitioner). AI/ML still fascinates me, though I have a love-hate relationship with the math behind it.
+
+**Currently:** building Vox at HKU, and open to DevOps / Cloud roles (AI/ML also welcome) — ideally around Science Park.
 
 ---
 
@@ -24,6 +26,23 @@ I'm passionate about full-stack development — I love crafting frontends just a
 **Hong Kong Diploma of Secondary Education (HKDSE)**  
 *Raimondi College*  
 *Sep 2016 – May 2022, Hong Kong*
+
+---
+
+## 💼 Experience
+
+**Full Stack Web Developer — HKU Faculty of Dentistry** · Sep 2026 – Present
+- Building the Vox web platform and API with HKU collaborators.
+
+**Risk Consulting — EY** · Aug 2026 – Sep 2026
+
+**Cyber Security Analyst (AI Developer) — Hoplite Technology Ltd** · Jun 2025 – Aug 2025
+- Summer internship.
+
+**Junior Programmer — Radiance Tech International Ltd** · Jun 2024 – Aug 2024
+- Summer internship.
+
+**Part-time Tutor — Standard Individual Education** · Jun 2022 – Oct 2025
 
 ---
 
@@ -46,6 +65,18 @@ I'm passionate about full-stack development — I love crafting frontends just a
 - Architected GUI-based exam management system with role-based access portals
 - Implemented comprehensive question bank, automated grading, and statistical analysis
 - Achieved high test coverage ensuring system reliability and maintainability
+
+### **Vox (HKU collaboration)**
+
+**Tech Stack:** Web + API
+- Web platform and API built with HKU Faculty of Dentistry collaborators; spec work tracked in a private repo.
+- No public link — the repositories belong to the HKU collaborator.
+
+### **Orbit — AI calendar app (personal project)**
+
+**Tech Stack:** Go, Dart/Flutter
+- AI calendar with smart scheduling and natural-language input.
+- Orbit-core (Go backend), Orbit-flutter (Dart app), plus Orbit-infra and supporting services.
 
 ---
 
